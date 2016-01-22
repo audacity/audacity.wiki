@@ -1,9 +1,2 @@
-Welcome to the audacity wiki!
+Release Notes for each release of Audacity can be found at http://wiki.audacityteam.org/wiki/Release_Notes .
 
-http://wiki.audacityteam.org/wiki/Release_Notes
-
-"Forbidden
-
-You don't have permission to access /wiki/Release_Notes on this server."
-
-http://audacityteam.org/download/source
