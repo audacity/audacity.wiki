@@ -2,7 +2,7 @@ While we're not particularly insistent about coding standards, there are a few t
 
 See also: 
 
-*[[Visual_Consistency|How Dialogs should Look]]
+*[[Visual Consistency|How Dialogs should Look]]
 *[https://github.com/audacity/audacity/blob/master/CODE_OF_CONDUCT.md Code of Conduct]
 
 == Conventions == 
