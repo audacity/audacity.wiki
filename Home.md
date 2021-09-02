@@ -1,13 +1,15 @@
 Welcome to the Audacity GitHub wiki!  
 
-* If you are looking for bugs to fix, please see our [Bug Lists](http://wiki.audacityteam.org/wiki/Bug_Lists).
+This wiki hosts information related to Audacity development. Here is some useful information to get started: 
 
-* If you wish to submit a pull request (other than for some simple text change) it's usually best to discuss this with us on [audacity-devel](https://lists.sourceforge.net/lists/listinfo/audacity-devel). 
+* [Build instructions](https://github.com/audacity/audacity/blob/master/BUILDING.md)
+* [Good first issues](https://github.com/audacity/audacity/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) - These issues are relatively straight-forward. They either require little knowledge about how Audacity works, or are otherwise easy to get into. 
+* The [Community Collaboration Project](https://github.com/audacity/audacity/projects/15). These issues may be more complex than good first issues, but tend to be fairly self-contained.
 
+This wiki is under construction! You may find more information on [the old developer wiki](https://wiki.audacityteam.org/wiki/For_Developers), though some of it may be severely outdated. 
+
+Further notes:
 * Translation changes must be submitted by subscribing to the [audacity-translation](https://lists.sourceforge.net/lists/listinfo/audacity-translation) list, even if only changing one or two words.
-
-* To report bugs or request features, please write to our [feedback address](http://audacityteam.org/contact/#feedback).   
-
 * If you would like help using Audacity, please register and ask on [Audacity Forum](http://forum.audacityteam.org).
 
   
