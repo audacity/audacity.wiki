@@ -34,7 +34,7 @@ that continues here, without any indent, because whitespace get rendered.")
    wxString::Format( _("Open file %s now?"), fileName );
    /*DONT USE:*/ _("Open file") + filename + _("now?")
 ```
-* Use the wxPLURAL macro for for [grammatical number](https://en.wikipedia.org/wiki/Grammatical_number#Types_of_number) (ie singular/plural - some languages do it diffrently): 
+* Use the wxPLURAL macro for for [grammatical number](https://en.wikipedia.org/wiki/Grammatical_number#Types_of_number) (ie singular/plural - some languages do it differently): 
 ```cpp
    wxString::Format( wxPLURAL("%d hour", "%d hours", iHours), iHours ) 
       //Note: you don't need the _() or wxT() prefixes here, it's built into the macro
