@@ -1,4 +1,5 @@
-[Home](https://github.com/audacity/audacity/wiki)
+* [Home](https://github.com/audacity/audacity/wiki)
+* [Roadmap](https://github.com/audacity/audacity/wiki/Roadmap)
 
 # Developer Info
 * [Coding Standards](https://github.com/audacity/audacity/wiki/Coding-Standards)
