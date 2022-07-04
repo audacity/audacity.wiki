@@ -3,22 +3,7 @@ Audacity is currently undergoing a massive code restructuring. As such, it is di
 That said, these are the main features we want to add to upcoming releases: 
 
 ## [3.2](https://github.com/audacity/audacity/milestone/8)
-### Effects
-* VST3 support
-* Non-destructive/Real-time effect support
-* New plugin manager
-* New default effect sorting
-
-### UI
-* UI performance improvements
-* New icons
-* New audio setup button
-* Zoom tool removal
-
-### System
-* Apple Silicon support
-* FFMPEG 5.0 support
-
+The preliminary list of changes can be found in the release notes: https://wiki.audacityteam.org/wiki/Release_Notes_3.2
 
 ## [3.3](https://github.com/audacity/audacity/milestone/12)
 ### Smart Clips 2.0
