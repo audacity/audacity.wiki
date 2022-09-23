@@ -30,6 +30,9 @@ Any further 3.x releases will be very light in terms of features, with the team 
 * A hub for huggingface AI effects (GSoC 2021)
 * Beats & measures and a linear decibel scale
 
+### various performance improvements
+* porting the track rendering to Direct2D/OpenGL
+* various other improvements
 
 
 
