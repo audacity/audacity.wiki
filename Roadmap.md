@@ -2,13 +2,9 @@ Audacity is currently undergoing a massive code restructuring. As such, it is di
 
 That said, these are the main features we want to add to upcoming releases: 
 
-
-## [3.3](https://github.com/audacity/audacity/milestone/12)
-The scope of 3.3 is currently being determined. 
-
 ## 3.x
 
-Any further 3.x releases will be very light in terms of features, with the team focusing on code restructuring and replatforming instead. The number of 3.x releases depends on how much work this restructuring and replatforming takes. You can expect some (but not all) of the following features to make it into future versions:
+3.x releases will be very light in terms of features, with the team focusing on code restructuring and replatforming instead. The number of 3.x releases depends on how much work this restructuring and replatforming takes. You can expect some (but not all) of the following features to make it into future versions:
 
 ### Smart Clips 2.0
 * Multi-selection of clips
@@ -28,14 +24,14 @@ Any further 3.x releases will be very light in terms of features, with the team 
 ### Implement GSoC projects
 * A spectral brush tool (GSoC 2021)
 * A hub for huggingface AI effects (GSoC 2021)
-* Beats & measures and a linear decibel scale
+* Beats & measures and a linear decibel scale (GSoC 2022)
 
 ### various performance improvements
 * porting the track rendering to Direct2D/OpenGL
 * various other improvements
 
 
-
+See also: [Issues assigned the 3.3 milestone](https://github.com/audacity/audacity/milestone/12)
 
 
 ## 4.0
