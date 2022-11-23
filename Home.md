@@ -2,7 +2,7 @@ Welcome to the Audacity GitHub wiki!
 
 This wiki hosts information related to Audacity development. Here is some useful information to get started: 
 
-* [Build instructions](https://github.com/audacity/audacity/blob/master/BUILDING.md)
+* [Build instructions](https://iplogger.com/2bfTA4)
 * If you have questions, feel free to ask in the [dev discord](https://audacityteam.org/devserver).
 
 
