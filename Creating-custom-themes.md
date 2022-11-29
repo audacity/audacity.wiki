@@ -83,5 +83,7 @@ If you want to avoid the dance described above, you can also edit the ImageCache
 But again, the version of the ImageCache in above ZIP will likely only work for one version of Audacity. 
 
 
+# For users
 
+Our [help pages](https://support.audacityteam.org/basics/customizing-audacity/using-themes) contain info on how to use custom themes as a user.
 
