@@ -1,2 +1,1 @@
-Release Notes for each release of Audacity can be found at http://wiki.audacityteam.org/wiki/Release_Notes .
-
+Release Notes for each release of Audacity can be found at https://support.audacityteam.org/additional-resources/changelog
