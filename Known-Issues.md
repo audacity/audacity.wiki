@@ -6,6 +6,7 @@
 * The issue is with specific hardware or drivers.
 * The issue is a side product of a particular algorithm, with no way around it (until scientific research discovers new algorithms).
 * The issue is a minor issue which doesn't fit well into our [Roadmap](Roadmap)
+* The issue is unactionable
 * (other reasons not listed here)
 
 While the Audacity team may accept patches by external developers which fix known issues, we believe that developer time is best spent on other bugs. 
