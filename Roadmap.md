@@ -14,7 +14,6 @@ That said, these are the main features we want to add to upcoming releases:
 
 ### Additional UI cleanup
 * removing special modes (select/draw/envelope/~~timeshift/zoom~~/multi-tool) in favor of a single contextual tool
-* Cleaning up the bottom bar
 * Simplifying some menu items
 * Reworking some dialogs
 
@@ -24,11 +23,12 @@ That said, these are the main features we want to add to upcoming releases:
 ### Implement GSoC projects
 * A spectral brush tool (GSoC 2021)
 * A hub for huggingface AI effects (GSoC 2021)
-* Beats & measures and a linear decibel scale (GSoC 2022)
 
-### various performance improvements
-* porting the track rendering to Direct2D/OpenGL
-* various other improvements
+### various other improvements
+* better filetype handling
+* Beats & measures improvements
+* non-destructive editing improvements
+* various performance improvements
 
 
 See also: [Issues assigned the 3.3 milestone](https://github.com/audacity/audacity/milestone/12)
