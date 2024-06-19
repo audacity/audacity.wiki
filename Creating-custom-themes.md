@@ -78,10 +78,9 @@ From here, you can do various things. Most importantly, "Save Theme Cache" creat
 
 If you want to avoid the dance described above, you can also edit the ImageCache.png directly. A copy for the version found in 3.2.x can be found below.
 
-[3.2.0 imagecache.zip](https://github.com/audacity/audacity/files/10104404/3.2.0.imagecache.zip)
+[3.2.0.imagecache.zip](https://github.com/user-attachments/files/15895595/3.2.0.imagecache.zip)
 
 But again, the version of the ImageCache in above ZIP will likely only work for one version of Audacity. 
-
 
 # For users
 
