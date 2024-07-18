@@ -4,34 +4,7 @@ That said, these are the main features we want to add to upcoming releases:
 
 ## 3.x
 
-3.x releases will be very light in terms of features, with the team focusing on code restructuring and replatforming instead. The number of 3.x releases depends on how much work this restructuring and replatforming takes. You can expect some (but not all) of the following features to make it into future versions:
-
-### Smart Clips 2.0
-* Multi-selection of clips
-* Grouping of clips
-* Overlapping clips
-* Additional clips improvements
-
-### Additional UI cleanup
-* removing special modes (select/draw/envelope/~~timeshift/zoom~~/multi-tool) in favor of a single contextual tool
-* Simplifying some menu items
-* Reworking some dialogs
-
-### Multi-track recording
-* Recording from desktop audio and mic at the same time to make podcasting easier
-
-### Implement GSoC projects
-* A spectral brush tool (GSoC 2021)
-* A hub for huggingface AI effects (GSoC 2021)
-
-### various other improvements
-* better filetype handling
-* Beats & measures improvements
-* non-destructive editing improvements
-* various performance improvements
-
-
-See also: [Issues assigned the 3.3 milestone](https://github.com/audacity/audacity/milestone/12)
+Audacity 3.x development has culminated with Audacity 3.6. Any future 3.x releases will mainly focus on stabilization.
 
 
 ## 4.0
